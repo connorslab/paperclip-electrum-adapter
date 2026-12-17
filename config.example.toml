@@ -1,0 +1,27 @@
+# Copy to config.toml. Enable only the coins you run.
+# Default: a reverse proxy on this host provides WSS to the wallet.
+[listen]
+host = "127.0.0.1"
+port = 8796
+# For direct WSS, set host to this node's LAN or VPN address and set both files.
+# cert = "fullchain.pem"
+# key = "privkey.pem"
+
+# Local plaintext Electrum. Check your server's actual TCP port.
+[btc]
+host = "127.0.0.1"
+port = 50001
+tls = false
+
+# Example of a separate Bitcoin Blake2b index with verified TLS.
+# [xbt]
+# host = "xbt-node.example"
+# port = 50002
+# tls = true
+# ca = "private-ca.pem"  # optional, for your own certificate authority
+
+# Example of a local Litecoin index on a different port.
+# [ltc]
+# host = "127.0.0.1"
+# port = 60001
+# tls = false

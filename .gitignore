@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.toml
+!config.example.toml
+*.pem
+*.crt
+*.key
+*.p12
+.env*
+*.log
